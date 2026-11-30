@@ -45,7 +45,7 @@ quantum-cli clients create --email developer@example.com --client-id sample-plug
 
 | 变量 | 类型、要求与默认值 | 覆盖方式与安全示例 | 秘密 |
 | --- | --- | --- | --- |
-| `QUANTUM_PLATFORM_URL` | 平台绝对 URL，可选，默认 https://quantum.io-vii.com | `--base-url`；https://platform.example.com | 否 |
+| `QUANTUM_PLATFORM_URL` | 平台绝对 URL，可选，默认 https://quantum.io7.tech | `--base-url`；https://platform.example.com | 否 |
 | `QUANTUM_CLIENT_ID` | 发布者标识，发布时必填，无默认值 | `--client-id`；sample-plugin-ci | 否 |
 | `QUANTUM_CLIENT_PRIVATE_JWKS` | 私钥集 JSON，未提供密钥文件时必填，无默认值 | `--client-private-jwks FILE` 优先；外部注入测试凭据 | 是 |
 | `QUANTUM_USER_TOKEN` | 用户访问令牌，创建客户端时可选，无默认值 | 无命令行令牌选项；不设置则交互登录 | 是 |
