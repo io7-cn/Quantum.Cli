@@ -6,7 +6,7 @@ namespace Quantum.Cli.Commands;
 
 internal static partial class QuantumCli
 {
-    private const string DefaultBaseUrl = "https://quantum.io-vii.com";
+    private const string DefaultBaseUrl = "https://quantum.io7.tech";
 
     public static async Task<int> RunAsync(string[] args)
     {

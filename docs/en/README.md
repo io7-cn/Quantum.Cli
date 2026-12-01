@@ -45,7 +45,7 @@ Command options override environment variables. All examples are fictional. A pr
 
 | Variable | Type, requirement and default | Override and safe example | Secret |
 | --- | --- | --- | --- |
-| `QUANTUM_PLATFORM_URL` | Absolute platform URL; optional; default https://quantum.io-vii.com | `--base-url`; https://platform.example.com | No |
+| `QUANTUM_PLATFORM_URL` | Absolute platform URL; optional; default https://quantum.io7.tech | `--base-url`; https://platform.example.com | No |
 | `QUANTUM_CLIENT_ID` | Publisher identifier; required for publication; no default | `--client-id`; sample-plugin-ci | No |
 | `QUANTUM_CLIENT_PRIVATE_JWKS` | Private key-set JSON; required unless a key file is supplied; no default | `--client-private-jwks FILE` takes precedence; use an externally injected test credential | Yes |
 | `QUANTUM_USER_TOKEN` | User access token; optional for client setup; no default | No command-line token option; omit for interactive login | Yes |
